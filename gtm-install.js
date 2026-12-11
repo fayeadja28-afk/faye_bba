@@ -11,6 +11,7 @@
      https://.../hello.html?gtm=              → revient au conteneur par défaut
    On peut aussi le changer avec le formulaire "Conteneur GTM" du site.
    ===================================================================== */
+var GTM_ID = "GTM-5CRD23LT";
 (function () {
   "use strict";
 
